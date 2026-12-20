@@ -1,5 +1,7 @@
 name = "timecard-cf-worker"
 main = "src/index.ts"
+# *.workers.dev は zone の外で WAF が効かないので公開しない (env にも継承される)
+workers_dev = false
 compatibility_date = "2024-12-01"
 
 [durable_objects]
